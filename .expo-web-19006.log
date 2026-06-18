@@ -1,0 +1,21 @@
+env: load .env
+env: export EXPO_PUBLIC_API_HOST
+Starting project at C:\Users\rvpan\Documents\office\ggfix-\ggfix-customer-app
+Starting Metro Bundler
+Waiting on http://localhost:19006
+Logs for your project will appear below.
+Web node_modules\expo\AppEntry.js ▓░░░░░░░░░░░░░░░  9.0% ( 3/10)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% ( 74/162)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% (165/266)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% (424/862)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% ( 598/2657)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% ( 782/2883)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% (1167/3068)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% (1468/3068)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.5% (1950/3068)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 63.8% (2451/3068)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 89.0% (2961/3139)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 91.8% (3273/3437)
+Web node_modules\expo\AppEntry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 92.6% (3499/3692)
+Web Bundled 48354ms node_modules\expo\AppEntry.js (3928 modules)
+ LOG  [web] Logs will appear in the browser console
